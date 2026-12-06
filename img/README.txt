@@ -1,1 +1,32 @@
-
+В исходном HTML изображения подключены по внешним URL, локальных файлов изображений внутри документа нет.
+Список найденных URL:
+https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/570/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/578080/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/489830/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/814380/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/782330/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/1551360/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/582010/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/275850/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/1190460/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/1426210/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/550/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/646570/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/440/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/227300/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/377160/header.jpg
+https://cdn.akamai.steamstatic.com/steam/apps/374320/header.jpg
